@@ -1204,7 +1204,7 @@ Free & open-source.
 | 🗂️ | [Directify](https://directify.app/founders) | No-code directory website builder with listings, categories, custom domain, SEO and an MCP server. | **56% OFF**: 2 years of Growth for $599 (instead of $1,368), no code needed, limited to 20 passes. Starts on 2026-11-24 | 2026-12-01 |
 | 🧩 | [EzyStudio](https://ezystudio.com) | AI website and app builder. Bring your own Claude, ChatGPT or Gemini plan: no credits and no AI markup. | **10% OFF** every payment, for good, on every regular plan (monthly, yearly or lifetime) with code **EARLYBF26**: Website ~~$5~~ $4.50/mo billed yearly, App ~~$24~~ $21.60/mo, Business ~~$39~~ $35.10/mo | 2026-11-22 |
 | 🧱 | [Liite Lifetime Bundle](https://liite.co/lifetime) | AI website and page builder (Liite Pro: custom domain, no badge, 12,000 AI credits that never expire) plus lifetime licenses for SmartSpreadsheets, PicBolt Pro, UtilBolt, Picify and MacSuite (14 Mac apps). Submitted by the developer. | **$249 one-time** instead of $1,444 bought separately (~83% OFF), no code needed. Only 500 bundles at this price | 2026-11-30 |
-| 🧾 | [Checkout Page](https://checkoutpage.com/black-friday) | Checkout pages, events and forms for tickets, memberships, payment plans and donations. Payments go straight to your own Stripe account. | **30% OFF** every paid plan, no code needed: first 6 months on monthly billing or first year on yearly billing (Launch $29 → $20.30/month). New paid plans only. | 2026-11-30 |
+| 🧾 | [Directoryeasy](https://Directoryeasy.com/) | DirectoryEasy is an AI-powered, no-code platform to build, customize, and monetize directory websites in minutes. | **30% OFF** Lifetime deal ( ~~$349~~ $244/mo).| 2026-12-09 |
 
 
 ### Ads & Paid listings
